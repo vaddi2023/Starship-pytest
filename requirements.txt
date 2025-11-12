@@ -1,0 +1,5 @@
+pytest
+requests
+requests-mock
+pytest-rerunfailures
+pytest-html
